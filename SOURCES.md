@@ -92,3 +92,16 @@ All 15 resource links were taken verbatim from web-search results that returned 
 ## Beacon
 
 Embedded exactly once per HTML page in the template's script-tag form, using the current token on file. Token value is not reproduced in this file or in the final report.
+
+
+## December 1, 2026 image replacements (photo audit — Q approved)
+
+The four files below were replaced on December 1, 2026 with same-filename swaps. The earlier entries for these filenames in the image list above are superseded and should no longer be used as the source record for the live files.
+
+- images/buyer-executive-meeting.jpg — Homepage buyer card (Private Equity & Healthcare Investors). REPLACED Dec 1, 2026. New image: an elegant boardroom with a long table set for a meeting. Source: https://commons.wikimedia.org/wiki/File:Elegant_boardroom_(Unsplash).jpg — Benjamin Child (Unsplash photo 0sT9YhNgSEs, via Wikimedia Commons). License: CC0. Date: Dec 1, 2026. Old image (Pexels 7433850, Vlada Karpovich, people brainstorming in an office) is replaced.
+- images/buyer-hospital-waiting-lounge.jpg — Homepage buyer card (Hospital Valuation Firms). REPLACED Dec 1, 2026. New image: a modern hospital waiting lounge with seating and tall windows. Source: https://www.pexels.com/photo/9203451/ — Eric Nixon (Pexels photo 9203451). License: Pexels License. Date: Dec 1, 2026. Old image (Pexels 4266935, Cedric Fauntleroy, doctor talking to a patient with a tablet) is replaced.
+
+- images/article1-hospital-dusk-cross.jpg — Article 1 hero. REPLACED Dec 1, 2026. New image: a white modern building corner seen from a low angle at dusk. Source: https://www.pexels.com/photo/31192334/ — Ramon Karolan (Pexels photo 31192334). License: Pexels License. Date: Dec 1, 2026. Old image (Pexels 9741531, Mathias Reding, low-angle hospital building with a green cross at dusk) is replaced.
+- images/article3-hospital-dusk.jpg — Article 3 hero. REPLACED Dec 1, 2026. New image: a dark curved modern tower at dusk with illuminated windows. Source: https://www.pexels.com/photo/10339605/ — Francesco Ungaro (Pexels photo 10339605). License: Pexels License. Date: Dec 1, 2026. Old image (Pexels 9741530, Mathias Reding, concrete building at twilight) is replaced.
+
+CORRECTION (Dec 1, 2026): the earlier entry for article3-hospital-dusk.jpg said the old image showed "a different building" from the old hospital. That was wrong — the old article3 image (Pexels 9741530) showed the same grey concrete hospital building as the old article1 image (Pexels 9741531) and buyer-hospital-dusk.jpg, from a different angle. The two NEW images are two different buildings, both different from that old grey hospital: the new article1 image (Pexels 31192334) is a white building corner, and the new article3 image (Pexels 10339605) is a dark curved tower.
