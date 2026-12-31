@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<link rel="canonical" href="https://hospitalvaluation.com/tools/hospital-valuation-calculator">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hospital Valuation Calculator — EBITDA and Revenue Multiples | HospitalValuation.com</title>
+<meta name="description" content="Estimate what a hospital or private healthcare company is worth on published 2026 multiples: 6.3x to 9.7x EBITDA by size band, cross-checked at 1.0x to 2.0x revenue.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hospital Valuation Calculator — EBITDA and Revenue Multiples">
+<meta property="og:description" content="Enter EBITDA and revenue. Enterprise value on published 2026 size-band multiples updates live, with the revenue cross-check beside it.">
+<meta property="og:url" content="https://hospitalvaluation.com/tools/hospital-valuation-calculator">
+<meta property="og:image" content="https://hospitalvaluation.com/images/hero-hospital-aerial-sunset.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Hospital Valuation Calculator — EBITDA and Revenue Multiples","description":"Enterprise value from published 2026 EBITDA size-band multiples for private healthcare companies, cross-checked against revenue multiples.","author":{"@type":"Organization","name":"Prime Domain Capital"},"publisher":{"@type":"Organization","name":"Prime Domain Capital"},"datePublished":"2026-12-31","mainEntityOfPage":{"@type":"WebPage","@id":"https://hospitalvaluation.com/tools/hospital-valuation-calculator"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What multiple do buyers pay for a hospital?","acceptedAnswer":{"@type":"Answer","text":"On the FOCUS Investment Banking 2026 dashboard published on this site's market-data page, private healthcare companies trade at 6.3x EBITDA for $1-3 million of EBITDA, 8.2x for $3-5 million and 9.7x for $5-10 million. The median healthcare-services EV/EBITDA is about 11.5x in 2026, down from 14.5x the prior year."}},{"@type":"Question","name":"Why cross-check with a revenue multiple?","acceptedAnswer":{"@type":"Answer","text":"EBITDA can be thin or negative at hospitals running near break-even, so buyers also price revenue: 1.0x for $1-5 million of revenue, 1.5x for $6-10 million and 2.0x for $10-50 million on the same FOCUS dashboard. When the two answers diverge, the gap itself is information about margins."}},{"@type":"Question","name":"Is the result a valuation opinion?","acceptedAnswer":{"@type":"Answer","text":"No. The multiples are published ranges for private healthcare companies, not transaction prices for any specific hospital. Real pricing turns on payer mix, market position, capital needs, debt and working capital, none of which a two-input calculator can see."}}]}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--pine:#0d2b26;--pine-2:#123830;--paper:#f6f2e9;--cream:#ece5d3;--brass:#b08a3e;--brass-l:#d9bd7a;--line:rgba(176,138,62,.3);--dim:#b9c2b8}
+*{margin:0;padding:0;box-sizing:border-box}body{background:var(--pine);color:var(--paper);font-family:'Inter',sans-serif;font-weight:300;line-height:1.7;overflow-x:hidden}
+nav.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:20px clamp(20px,4vw,52px);border-bottom:1px solid var(--line)}
+.brand{font-size:15px;font-weight:700;letter-spacing:.24em;color:var(--brass-l);text-transform:uppercase;text-decoration:none}
+.price-tag{font-size:12px;letter-spacing:.16em;color:var(--dim);text-transform:uppercase}.price-tag b{color:var(--brass-l)}
+main{max-width:980px;margin:auto;padding:clamp(48px,8vw,96px) clamp(20px,4vw,52px) 80px}
+.eyebrow{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--brass-l);margin-bottom:22px}
+h1{font-family:'Fraunces',serif;font-weight:400;font-size:clamp(40px,6vw,72px);line-height:1.08;overflow-wrap:break-word}h1 em{font-style:italic;color:var(--brass-l)}
+.lede{margin-top:24px;max-width:62ch;font-size:19px;color:var(--dim)}
+.card{background:var(--pine-2);border:1px solid var(--line);border-top:3px solid var(--brass);padding:clamp(22px,4vw,40px);margin-top:44px}
+label{display:block;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--brass-l);margin:20px 0 8px}
+input{width:100%;padding:14px;font-size:18px;border:1px solid var(--line);background:var(--pine);color:var(--paper);border-radius:0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 22px}@media(max-width:640px){.grid{grid-template-columns:1fr}}
+.out{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:32px}@media(max-width:640px){.out{grid-template-columns:1fr}}
+.box{border:1px solid var(--line);padding:20px}.box small{display:block;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--brass-l)}
+.box strong{display:block;font-family:'Fraunces',serif;font-weight:400;font-size:clamp(24px,3vw,32px);margin-top:8px;color:var(--paper);overflow-wrap:break-word}
+.note{color:var(--dim);line-height:1.65;font-size:15px;margin-top:22px}.note a{color:var(--brass-l)}
+.summary{font-size:18px;color:var(--paper);margin-top:28px}
+h2{font-family:'Fraunces',serif;font-weight:400;font-size:clamp(28px,4vw,40px);line-height:1.15;margin:56px 0 8px}
+h3{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--brass-l);margin:32px 0 6px}
+.faq p{color:var(--dim);max-width:68ch}
+.foot{border-top:1px solid var(--line);padding:34px clamp(20px,4vw,52px);display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;color:var(--dim);font-size:14px}
+.foot a{color:var(--brass-l);text-decoration:none}
+table{width:100%;border-collapse:collapse;margin-top:28px;font-size:16px}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}th{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--brass-l)}td:last-child,th:last-child{text-align:right;color:var(--paper)}td{color:var(--dim)}
+</style></head><body>
+<nav class="top"><a class="brand" href="/">HospitalValuation.com</a><span class="price-tag">For sale · <b>$9,888</b> Buy Now</span></nav>
+<main>
+<p class="eyebrow">Tools · Valuation Multiples</p>
+<h1>What a hospital is worth starts with <em>two numbers.</em></h1>
+<p class="lede">Buyers price hospitals and private healthcare companies on earnings first and revenue second, and the multiple rises with size: a small operator with $2 million of EBITDA changes hands at a lower multiple than a platform earning $8 million, because the larger asset carries more durable cash flow and a deeper buyer pool. Enter EBITDA and revenue, and both published answers appear side by side.</p>
+<section class="card" aria-label="Hospital valuation calculator">
+<div class="grid">
+<div><label for="ebitda">Annual EBITDA ($)</label><input id="ebitda" type="number" min="0" step="100000" value="6000000"></div>
+<div><label for="revenue">Annual revenue ($)</label><input id="revenue" type="number" min="0" step="500000" value="30000000"></div>
+</div>
+<div class="out">
+<div class="box"><small id="ebitda-label">Enterprise value · EBITDA multiple</small><strong id="ev-ebitda">—</strong></div>
+<div class="box"><small id="revenue-label">Cross-check · revenue multiple</small><strong id="ev-revenue">—</strong></div>
+<div class="box"><small>Implied EBITDA margin</small><strong id="margin">—</strong></div>
+<div class="box"><small>At the 11.5x sector median</small><strong id="ev-median">—</strong></div>
+</div>
+<p class="summary" id="summary"></p>
+<table aria-label="Published 2026 valuation multiples"><thead><tr><th>Size band</th><th>Basis</th><th>Multiple</th></tr></thead><tbody>
+<tr><td>$1–3M EBITDA</td><td>EV / EBITDA</td><td>6.3x</td></tr>
+<tr><td>$3–5M EBITDA</td><td>EV / EBITDA</td><td>8.2x</td></tr>
+<tr><td>$5–10M EBITDA</td><td>EV / EBITDA</td><td>9.7x</td></tr>
+<tr><td>$1–5M revenue</td><td>EV / revenue</td><td>1.0x</td></tr>
+<tr><td>$6–10M revenue</td><td>EV / revenue</td><td>1.5x</td></tr>
+<tr><td>$10–50M revenue</td><td>EV / revenue</td><td>2.0x</td></tr>
+</tbody></table>
+<p class="note">Multiples are the FOCUS Investment Banking Healthcare EBITDA Multiples 2026 dashboard figures published on this site's <a href="/market-data">market-data page</a> (last updated December 1, 2026), where the median healthcare-services EV/EBITDA is about 11.5x in 2026, down from 14.5x the prior year. The dashboard covers private healthcare companies and is published for educational use; these are ranges, not transaction prices for any specific hospital. Inputs outside the published bands use the nearest band and say so in the summary. Enterprise value here is before debt, cash and working-capital adjustments. For information only, not a valuation opinion or investment advice.</p>
+<p class="note">Cite this page: Prime Domain Capital, “Hospital Valuation Calculator,” HospitalValuation.com. https://hospitalvaluation.com/tools/hospital-valuation-calculator</p>
+</section>
+<section class="faq" aria-label="Questions">
+<h2>Asked, and answered.</h2>
+<h3>Why does the multiple rise with size?</h3>
+<p>Scale buys resilience. A company earning $8 million can absorb a lost contract, a payer-rate cut or a bad flu season and still service debt; a company earning $1.5 million often cannot. Buyers pay for that durability, and lenders finance it more readily, which is why the FOCUS dashboard steps from 6.3x at $1–3 million of EBITDA to 9.7x at $5–10 million — still below the roughly 11.5x median for healthcare services overall.</p>
+<h3>When do the two answers disagree?</h3>
+<p>When margins are thin. This site's market-data page records a median hospital operating margin of 1.1% calendar-year-to-date through September 2026, the lowest of the year, with nearly half of U.S. hospitals operating at a loss. At margins like those, an EBITDA multiple produces a small number or none at all, and buyers fall back on revenue — 2.0x for a $10–50 million operator — or on the value of the license, the market and the real estate. A wide gap between the two boxes above is the calculator telling you the earnings, not the multiple, are the problem.</p>
+<h3>What does a real valuation add?</h3>
+<p>Payer mix, physician alignment, deferred capital spending, pension and debt obligations, and whether the buyer is a strategic system or a financial sponsor. The deal data on the market-data page shows why that matters: 43.5% of 2025 hospital deals involved a financially distressed party, a record share, and distressed sellers do not collect platform multiples. Use this page to frame the conversation, not to close it.</p>
+</section></main>
+<footer class="foot"><span>© 2026 Prime Domain Capital. Private holder selling its own domain assets.</span><span><a href="/">HospitalValuation.com</a> · <a href="/market-data">Market data</a> · <a href="mailto:info@primedomaincapital.com">Contact</a></span></footer>
+<script>
+const $=id=>document.getElementById(id);
+const money=n=>n.toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0});
+function ebitdaMultiple(e){
+  if(e<1000000)return[6.3,'below the published $1–10M EBITDA bands, so the nearest band (6.3x) is applied'];
+  if(e<=3000000)return[6.3,''];
+  if(e<=5000000)return[8.2,''];
+  if(e<=10000000)return[9.7,''];
+  return[9.7,'above the published $1–10M EBITDA bands, so the nearest band (9.7x) is applied'];
+}
+function revenueMultiple(r){
+  if(r<1000000)return[1.0,'below the published $1–50M revenue bands, so the nearest band (1.0x) is applied'];
+  if(r<=5000000)return[1.0,''];
+  if(r<=10000000)return[1.5,''];
+  if(r<=50000000)return[2.0,''];
+  return[2.0,'above the published $1–50M revenue bands, so the nearest band (2.0x) is applied'];
+}
+function calc(){
+  const e=Math.max(0,+$('ebitda').value||0), r=Math.max(0,+$('revenue').value||0);
+  const [em,en]=ebitdaMultiple(e), [rm,rn]=revenueMultiple(r);
+  const evE=e*em, evR=r*rm;
+  $('ebitda-label').textContent='Enterprise value · '+em.toFixed(1)+'x EBITDA';
+  $('revenue-label').textContent='Cross-check · '+rm.toFixed(1)+'x revenue';
+  $('ev-ebitda').textContent=money(evE);
+  $('ev-revenue').textContent=money(evR);
+  $('margin').textContent=r>0?(100*e/r).toFixed(1)+'%':'—';
+  $('ev-median').textContent=money(e*11.5);
+  let s='At '+money(e)+' of EBITDA, the '+em.toFixed(1)+'x size-band multiple values the business at '+money(evE)+'. The revenue cross-check, '+rm.toFixed(1)+'x on '+money(r)+', gives '+money(evR)+'. At the sector median of 11.5x, the same EBITDA would support '+money(e*11.5)+'.';
+  const notes=[en,rn].filter(Boolean);
+  if(notes.length)s+=' Note: an input sits '+notes.join('; and ')+'.';
+  $('summary').textContent=s;
+}
+['ebitda','revenue'].forEach(id=>$(id).addEventListener('input',calc));
+calc();
+</script>
+<!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "1407571ec8bc45c3a082c91096558135"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>
